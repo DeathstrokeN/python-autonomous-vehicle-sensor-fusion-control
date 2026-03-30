@@ -1,0 +1,6 @@
+{
+  "tracking_rmse_m": 0.16101523975358026,
+  "max_tracking_error_m": 0.328326582069444,
+  "mean_abs_yaw_est_error_rad": 0.003596494359763711,
+  "mean_abs_speed_est_error_mps": 0.015135085146038464
+}
